@@ -63,7 +63,7 @@ const PricingCenteredCards = ({
       >
         <GridOrCarousel>
           {plans.map((plan) => (
-            <div key={plan.tag} className="flex flex-col items-center gap-5 p-5 h-full card rounded text-center">
+            <div key={plan.tag} className="flex flex-col items-center gap-5 p-5 h-full card rounded overflow-hidden text-center">
               <span className="px-5 py-2 text-sm card rounded">{plan.tag}</span>
 
               <div className="flex flex-col gap-1">
