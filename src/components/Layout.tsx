@@ -19,7 +19,9 @@ export default function Layout() {
   {
     "name": "FAQ",
     "href": "#faq"
-  }
+  },
+  { name: "Contact", href: "/contact" },
+
 ];
 
   return (
